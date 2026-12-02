@@ -18,5 +18,6 @@ MonoBehaviour:
   canBePurchased: 1
   shopCost: 2
   power: 2
-  bounciness: 0
-  traction: 0.5
+  bounciness: 3
+  traction: 1
+  income: 5
