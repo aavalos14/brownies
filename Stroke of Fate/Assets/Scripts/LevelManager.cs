@@ -11,7 +11,8 @@ public class LevelManager : MonoBehaviour
     [SerializeField] private string levelsCompleted = "Levels Completed";
     private string grasslandBGColor = "#00FFFF"; // Cyan
     private string volcanoBGColor = "#392021"; // Dark Red
-    private string spaceBGColor = "#181425"; // Navy Blue
+    private string dungeonBGColor = "#181425"; // Navy Blue
+    private string cosmicBGColor = "#18205D"; // Blue
 
     private void Start()
     {
@@ -59,17 +60,21 @@ public class LevelManager : MonoBehaviour
         }
 
         string backgroundHexColor;
-        if (currentLevelIndex < 3)
+        if (currentLevelIndex < 5)
         {
             backgroundHexColor = grasslandBGColor;
         }
-        else if (currentLevelIndex < 6)
+        else if (currentLevelIndex < 8)
         {
             backgroundHexColor = volcanoBGColor;
         }
+        else if (currentLevelIndex < 11)
+        {
+            backgroundHexColor = dungeonBGColor;
+        }
         else
         {
-            backgroundHexColor = spaceBGColor;
+            backgroundHexColor = cosmicBGColor;
         }
 
         if (ColorUtility.TryParseHtmlString(backgroundHexColor, out Color color))
