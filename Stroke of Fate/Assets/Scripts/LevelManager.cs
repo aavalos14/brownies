@@ -5,6 +5,7 @@ public class LevelManager : MonoBehaviour
 {
     public GameObject[] levels; // Assign Level_1, Level_2, etc., here in the Inspector
     [SerializeField] private Camera mainCamera; // Assign the main camera in the Inspector
+    [SerializeField] private GameObject rightColumn;
     private int currentLevelIndex = 0;
     public int par = 5; // Default par value, can be adjusted per level if needed
     [SerializeField] private StudioEventEmitter eventEmitter;
@@ -41,6 +42,19 @@ public class LevelManager : MonoBehaviour
     {
         int nextLevelIndex = currentLevelIndex + 1;
         eventEmitter.SetParameter(levelsCompleted, nextLevelIndex);
+
+        if (currentLevelIndex == 0)
+        {
+            GameObject column = rightColumn != null ? rightColumn : GameObject.Find("Right Column");
+            if (column == null)
+            {
+                Debug.LogError("Could not find an active GameObject named 'Right Column'.", this);
+            }
+            else
+            {
+                column.SetActive(false);
+            }
+        }
 
         if (nextLevelIndex < levels.Length)
         {

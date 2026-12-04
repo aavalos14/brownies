@@ -103695,6 +103695,7 @@ MonoBehaviour:
   - {fileID: 1913777693}
   - {fileID: 2075645766}
   mainCamera: {fileID: 519420031}
+  rightColumn: {fileID: 1576131141}
   par: 5
   eventEmitter: {fileID: 1275221470}
   levelsCompleted: Levels Completed
