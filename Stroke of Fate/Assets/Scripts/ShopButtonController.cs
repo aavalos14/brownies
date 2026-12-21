@@ -25,7 +25,6 @@ public class ShopButtonController : MonoBehaviour
             return;
         }
         logicScript.AddGold(-itemSO.shopCost);
-        logicScript.UpdateIncomeText(itemSO.income);
 
         golfBallController.SetBallData(itemSO);
         

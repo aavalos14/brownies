@@ -66,6 +66,11 @@ public class GolfBallController : MonoBehaviour
         ballPower = ballData.power;
         wallVelocityMultiplier = ballData.bounciness;
         ballIncome = ballData.income;
+
+        if (logicScript != null)
+        {
+            logicScript.UpdateBallStats(ballData);
+        }
     }
 
     public void SetBallData(BallData newBallData)
@@ -347,7 +352,7 @@ public class GolfBallController : MonoBehaviour
         if (rb == null)
             return;
 
-        float actualForce = currentPowerPercent * maxShotForce * ballPower;
+        float actualForce = CalculateShotForce();
 
         rb.AddForce(shotDirection * actualForce,ForceMode2D.Impulse);
         FMODUnity.RuntimeManager.PlayOneShot(shotEvent, transform.position);
@@ -379,10 +384,10 @@ public class GolfBallController : MonoBehaviour
 
         if (powerText != null)
         {
-            int displayPercent =
-                Mathf.RoundToInt(currentPowerPercent * 100f);
+            int displayForce =
+                Mathf.RoundToInt(CalculateShotForce());
 
-            powerText.text = $"{displayPercent}%";
+            powerText.text = displayForce.ToString();
         }
 
         if (sliderFillImage != null && powerBarGradient != null)
@@ -390,5 +395,10 @@ public class GolfBallController : MonoBehaviour
             sliderFillImage.color =
                 powerBarGradient.Evaluate(currentPowerPercent);
         }
+    }
+
+    private float CalculateShotForce()
+    {
+        return currentPowerPercent * maxShotForce * ballPower;
     }
 }

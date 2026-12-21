@@ -27,6 +27,15 @@ public class logic : MonoBehaviour
     public int gold = 0;
     [SerializeField] private TMP_Text goldText;
     [SerializeField] private TMP_Text IncomeText;
+
+    [Header("Stat")]
+    [SerializeField] private TMP_Text PowerText;
+    [SerializeField] private TMP_Text MulliganText;
+    [SerializeField] private TMP_Text TractionText;
+    [SerializeField] private TMP_Text BouncinessText;
+    [SerializeField] private TMP_Text MagnetismText;
+    [SerializeField] private TMP_Text ResistsText;
+
     void Start()
     {
         score = 0;
@@ -162,4 +171,29 @@ public class logic : MonoBehaviour
     {
         IncomeText.text = "Income: " + incomeValue;
     }
+     public void UpdateBallStats(BallData ballData)
+    {
+        if (ballData == null)
+        {
+            Debug.LogError("Cannot display ball stats because the BallData is null.", this);
+            return;
+        }
+
+        if (PowerText != null)
+        {
+            PowerText.text = "Power: " + ballData.power;
+        }
+
+        if (BouncinessText != null)
+        {
+            BouncinessText.text = "Bounciness: " + ballData.bounciness;
+        }
+
+        if (TractionText != null)
+        {
+            TractionText.text = "Traction: " + ballData.traction;
+        }
+
+        UpdateIncomeText(ballData.income);
+}
 }
