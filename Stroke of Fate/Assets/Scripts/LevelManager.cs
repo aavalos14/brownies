@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
+using TMPro;
 using FMODUnity;
 
 public class LevelManager : MonoBehaviour
@@ -12,12 +13,21 @@ public class LevelManager : MonoBehaviour
 
     private int currentLevelIndex = 0;
     public int par = 5; // Default par value, can be adjusted per level if needed
+    [SerializeField] private int[] levelPars;
+    private int defaultPar;
+    [SerializeField] private TMP_Text parText;
     [SerializeField] private StudioEventEmitter eventEmitter;
     [SerializeField] private string levelsCompleted = "Levels Completed";
     private string grasslandBGColor = "#00FFFF"; // Cyan
     private string volcanoBGColor = "#392021"; // Dark Red
     private string dungeonBGColor = "#181425"; // Navy Blue
     private string cosmicBGColor = "#18205D"; // Blue
+
+    private void Awake()
+    {
+        defaultPar = par;
+        SetParForLevel(currentLevelIndex);
+    }
 
     private void Start()
     {
@@ -36,11 +46,24 @@ public class LevelManager : MonoBehaviour
             levels[i].SetActive(false);
         }
 
+        currentLevelIndex = index;
+        SetParForLevel(index);
+
         // Activate the target level
         levels[index].SetActive(true);
-        currentLevelIndex = index;
         SetInventoryBGVisible(currentLevelIndex > 0);
         UpdateBackgroundColor();
+    }
+
+    private void SetParForLevel(int index)
+    {
+        par = levelPars != null && index < levelPars.Length
+            ? levelPars[index]
+            : defaultPar;
+        if (parText != null)
+        {
+            parText.text = $"Par {par}";
+        }
     }
 
     // Call this method when the current level is finished

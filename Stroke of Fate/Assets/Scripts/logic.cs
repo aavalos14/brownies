@@ -76,17 +76,17 @@ public class logic : MonoBehaviour
     {
         if (strokeText != null)
         {
-            if (stroke == 4)
+            if (levelManager.par - stroke == 1)
             {
                 strokeText.color = Color.yellow;
                 strokeText.text = "Stroke: " + stroke;
             }
-            else if (stroke == 5)
+            else if (levelManager.par - stroke == 0)
             {
                 strokeText.color = Color.red;
                 strokeText.text = "Stroke: 5";
             }
-            else if (stroke > 5)
+            else if (levelManager.par - stroke < 0)
             {
                 strokeText.color = Color.red;
                 strokeText.text = "Stroke: 5+";

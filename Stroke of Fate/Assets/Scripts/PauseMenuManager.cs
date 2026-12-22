@@ -411,7 +411,7 @@ public class PauseMenuManager : MonoBehaviour
         Time.timeScale = 1f;
         isPaused = false;
 
-        FMODUnity.StudioEventEmitter musicEmitter = FindFirstObjectByType<FMODUnity.StudioEventEmitter>();
+        FMODUnity.StudioEventEmitter musicEmitter = FindAnyObjectByType<FMODUnity.StudioEventEmitter>();
         if (musicEmitter != null)
         {
             bool allowFadeout = musicEmitter.AllowFadeout;

@@ -9108,10 +9108,10 @@ CompositeCollider2D:
   m_ColliderPaths: []
   m_CompositePaths:
     m_Paths:
-    - - {x: 45.999973, y: -15}
-      - {x: 45.999973, y: -11}
-      - {x: 42, y: -11.00003}
-      - {x: 42.00003, y: -15}
+    - - {x: 46.003113, y: -15.003144}
+      - {x: 46.003113, y: -10.996856}
+      - {x: 41.996857, y: -10.996885}
+      - {x: 41.996887, y: -15.003144}
   m_VertexDistance: 0.0005
   m_OffsetDistance: 0.00005
   m_UseDelaunayMesh: 0
@@ -9231,7 +9231,7 @@ TilemapRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
+  m_ChunkCullingBounds: {x: 0.0031446815, y: 0.0031446815, z: 0}
   m_MaxChunkCount: 16
   m_MaxFrameAge: 16
   m_SortOrder: 0
@@ -10092,7 +10092,7 @@ TilemapRenderer:
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
+  m_ChunkCullingBounds: {x: 0.0031446815, y: 0.0031446815, z: 0}
   m_MaxChunkCount: 16
   m_MaxFrameAge: 16
   m_SortOrder: 0
@@ -25930,7 +25930,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: +1000
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 31f0004710c50c148875f3cfdefc7482, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: c6cf50bb9dc0f3e4598ca4668c91ea22, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: 79459efec17a4d00a321bdcc27bbc385, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -26145,8 +26145,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'Score: 0'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 31f0004710c50c148875f3cfdefc7482, type: 2}
-  m_sharedMaterial: {fileID: -4138129891051641745, guid: 31f0004710c50c148875f3cfdefc7482, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: c6cf50bb9dc0f3e4598ca4668c91ea22, type: 2}
+  m_sharedMaterial: {fileID: 2726345915613147085, guid: c6cf50bb9dc0f3e4598ca4668c91ea22, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -26258,7 +26258,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: -600, y: 200}
-  m_SizeDelta: {x: 200, y: 50}
+  m_SizeDelta: {x: 250, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &439949305
 MonoBehaviour:
@@ -26437,30 +26437,30 @@ CompositeCollider2D:
   m_ColliderPaths: []
   m_CompositePaths:
     m_Paths:
-    - - {x: 10.99997, y: -16}
-      - {x: 10.99997, y: 16}
-      - {x: -7, y: 15.999971}
-      - {x: -6.9999704, y: -16}
-    - - {x: 10, y: -14.999971}
-      - {x: -6, y: -14.999971}
-      - {x: -5.9999704, y: -4}
-      - {x: 0, y: -3.999971}
-      - {x: -0.000029300001, y: -3.375}
-      - {x: -6, y: -3.3749704}
-      - {x: -5.9999704, y: 7}
-      - {x: 1, y: 7.0000296}
-      - {x: 0.99997073, y: 7.625}
-      - {x: -6, y: 7.6250296}
-      - {x: -5.9999704, y: 15}
-      - {x: 10, y: 14.999971}
-      - {x: 9.99997, y: 11.625}
-      - {x: 1, y: 11.62497}
-      - {x: 1.0000293, y: 11}
-      - {x: 10, y: 10.99997}
-      - {x: 9.99997, y: -8.375}
-      - {x: 2, y: -8.37503}
-      - {x: 2.0000293, y: -9}
-      - {x: 10, y: -9.00003}
+    - - {x: 11.003115, y: -16.003145}
+      - {x: 11.003115, y: 16.003145}
+      - {x: -7.0031447, y: 16.003117}
+      - {x: -7.003115, y: -16.003145}
+    - - {x: 9.996856, y: -14.996827}
+      - {x: -5.9968553, y: -14.996827}
+      - {x: -5.9968257, y: -4.0031447}
+      - {x: 0.0031446, y: -4.0031157}
+      - {x: 0.0031153, y: -3.374214}
+      - {x: -5.9968553, y: -3.3741848}
+      - {x: -5.9968257, y: 6.9968553}
+      - {x: 1.0031447, y: 6.996885}
+      - {x: 1.0031154, y: 7.6257863}
+      - {x: -5.9968553, y: 7.625816}
+      - {x: -5.9968257, y: 14.996856}
+      - {x: 9.996856, y: 14.996827}
+      - {x: 9.996826, y: 11.625786}
+      - {x: 0.9968553, y: 11.625756}
+      - {x: 0.9968846, y: 10.996856}
+      - {x: 9.996856, y: 10.996826}
+      - {x: 9.996826, y: -8.374214}
+      - {x: 1.9968553, y: -8.374244}
+      - {x: 1.9968845, y: -9.003144}
+      - {x: 9.996856, y: -9.003174}
   m_VertexDistance: 0.0005
   m_OffsetDistance: 0.00005
   m_UseDelaunayMesh: 0
@@ -26580,7 +26580,7 @@ TilemapRenderer:
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
+  m_ChunkCullingBounds: {x: 0.0031446815, y: 0.0031446815, z: 0}
   m_MaxChunkCount: 16
   m_MaxFrameAge: 16
   m_SortOrder: 0
@@ -38148,7 +38148,7 @@ TilemapRenderer:
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
+  m_ChunkCullingBounds: {x: 0.0031446815, y: 0.0031446815, z: 0}
   m_MaxChunkCount: 16
   m_MaxFrameAge: 16
   m_SortOrder: 0
@@ -55781,7 +55781,7 @@ TilemapRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
+  m_ChunkCullingBounds: {x: 0.0031446815, y: 0.0031446815, z: 0}
   m_MaxChunkCount: 16
   m_MaxFrameAge: 16
   m_SortOrder: 0
@@ -70134,7 +70134,7 @@ TilemapRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
+  m_ChunkCullingBounds: {x: 0.0031446815, y: 0.0031446815, z: 0}
   m_MaxChunkCount: 16
   m_MaxFrameAge: 16
   m_SortOrder: 0
@@ -80853,34 +80853,34 @@ CompositeCollider2D:
   m_ColliderPaths: []
   m_CompositePaths:
     m_Paths:
-    - - {x: 10.99997, y: -16}
-      - {x: 11.00003, y: -8}
-      - {x: 37, y: -7.9999704}
-      - {x: 36.999973, y: 10}
-      - {x: 4, y: 9.99997}
-      - {x: 3.9999704, y: -9}
-      - {x: -7, y: -9.00003}
-      - {x: -6.9999704, y: -16}
-    - - {x: 10, y: -14.999971}
-      - {x: -6, y: -14.999971}
-      - {x: -5.9999704, y: -10}
-      - {x: 5, y: -9.99997}
-      - {x: 5.0000296, y: 9}
-      - {x: 36, y: 8.99997}
-      - {x: 35.999973, y: -6}
-      - {x: 10, y: -6.000029}
-    - - {x: 8.99997, y: -2}
-      - {x: 8.99997, y: 6}
-      - {x: 8, y: 5.999971}
-      - {x: 8.00003, y: -2}
-    - - {x: 22.999971, y: 3}
-      - {x: 22.999971, y: 4}
-      - {x: 12, y: 3.999971}
-      - {x: 12.00003, y: 3}
-    - - {x: 18.999971, y: -3}
-      - {x: 18.999971, y: 0}
-      - {x: 16, y: -0.000029300001}
-      - {x: 16.000029, y: -3}
+    - - {x: 11.003115, y: -16.003145}
+      - {x: 11.003174, y: -8.003144}
+      - {x: 37.003143, y: -8.003115}
+      - {x: 37.003113, y: 10.003144}
+      - {x: 3.9968553, y: 10.003115}
+      - {x: 3.9968257, y: -8.996856}
+      - {x: -7.0031447, y: -8.996885}
+      - {x: -7.003115, y: -16.003145}
+    - - {x: 9.996856, y: -14.996827}
+      - {x: -5.9968553, y: -14.996827}
+      - {x: -5.9968257, y: -10.003144}
+      - {x: 5.0031447, y: -10.003115}
+      - {x: 5.0031743, y: 8.996856}
+      - {x: 35.996857, y: 8.996826}
+      - {x: 35.99683, y: -5.9968553}
+      - {x: 9.996856, y: -5.9968843}
+    - - {x: 9.003115, y: -2.0031447}
+      - {x: 9.003115, y: 6.0031447}
+      - {x: 7.9968553, y: 6.0031157}
+      - {x: 7.996885, y: -2.0031447}
+    - - {x: 23.003117, y: 2.9968553}
+      - {x: 23.003117, y: 4.0031447}
+      - {x: 11.996856, y: 4.0031157}
+      - {x: 11.996885, y: 2.9968553}
+    - - {x: 19.003117, y: -3.0031447}
+      - {x: 19.003117, y: 0.0031446}
+      - {x: 15.996856, y: 0.0031153}
+      - {x: 15.996885, y: -3.0031447}
   m_VertexDistance: 0.0005
   m_OffsetDistance: 0.00005
   m_UseDelaunayMesh: 0
@@ -81000,7 +81000,7 @@ TilemapRenderer:
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
+  m_ChunkCullingBounds: {x: 0.0031446815, y: 0.0031446815, z: 0}
   m_MaxChunkCount: 16
   m_MaxFrameAge: 16
   m_SortOrder: 0
@@ -94277,7 +94277,7 @@ TilemapRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
+  m_ChunkCullingBounds: {x: 0.0031446815, y: 0.0031446815, z: 0}
   m_MaxChunkCount: 16
   m_MaxFrameAge: 16
   m_SortOrder: 0
@@ -104441,9 +104441,11 @@ MonoBehaviour:
   - {fileID: 1913777693}
   - {fileID: 2075645766}
   mainCamera: {fileID: 519420031}
-  rightColumn: {fileID: 0}
+  rightColumn: {fileID: 1576131141}
   InventoryBG: {fileID: 1691689508}
   par: 5
+  levelPars: 0500000004000000040000000400000005000000040000000300000005000000040000000300000004000000040000000600000004000000
+  parText: {fileID: 2115001107}
   eventEmitter: {fileID: 1275221470}
   levelsCompleted: Levels Completed
 --- !u!4 &1275221469
@@ -106426,7 +106428,7 @@ TilemapRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
+  m_ChunkCullingBounds: {x: 0.0031446815, y: 0.0031446815, z: 0}
   m_MaxChunkCount: 16
   m_MaxFrameAge: 16
   m_SortOrder: 0
@@ -113835,7 +113837,7 @@ TilemapRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
+  m_ChunkCullingBounds: {x: 0.0031446815, y: 0.0031446815, z: 0}
   m_MaxChunkCount: 16
   m_MaxFrameAge: 16
   m_SortOrder: 0
@@ -135493,7 +135495,6 @@ GameObject:
   - component: {fileID: 1691689511}
   - component: {fileID: 1691689508}
   - component: {fileID: 1691689510}
-  - component: {fileID: 1691689509}
   m_Layer: 5
   m_Name: InventoryBG
   m_TagString: Untagged
@@ -135531,18 +135532,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &1691689509
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1691689507}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9ec4100869f622e41915e4a758fd4668, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
 --- !u!114 &1691689510
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -135714,34 +135703,34 @@ CompositeCollider2D:
   m_ColliderPaths: []
   m_CompositePaths:
     m_Paths:
-    - - {x: 10.99997, y: -16}
-      - {x: 11.00003, y: -8}
-      - {x: 24, y: -8.00003}
-      - {x: 24.000029, y: -16}
-      - {x: 37, y: -15.999971}
-      - {x: 36.999973, y: 10}
-      - {x: 11, y: 10.00003}
-      - {x: 10.99997, y: 16}
-      - {x: -7, y: 15.999971}
-      - {x: -6.9999704, y: -16}
-    - - {x: 36, y: -14.999971}
-      - {x: 25, y: -14.999971}
-      - {x: 24.999971, y: -6}
-      - {x: 12.5, y: -5.9999704}
-      - {x: 12.50003, y: -3}
-      - {x: 13, y: -2.999971}
-      - {x: 12.999996, y: -2.1874936}
-      - {x: 12.875016, y: -1.9999838}
-      - {x: 13, y: -1.8749893}
-      - {x: 12.99997, y: -1}
-      - {x: 12, y: -1.0000293}
-      - {x: 12.000009, y: -1.8750076}
-      - {x: 12.124913, y: -2}
-      - {x: 12.062493, y: -2.0000188}
-      - {x: 12, y: -2.1875043}
-      - {x: 11.99997, y: -6}
-      - {x: 10, y: -6.000029}
-      - {x: 9.99997, y: -8}
+    - - {x: 11.003115, y: -16.003145}
+      - {x: 11.003174, y: -8.003144}
+      - {x: 23.996855, y: -8.003174}
+      - {x: 23.996883, y: -16.003145}
+      - {x: 37.003143, y: -16.003117}
+      - {x: 37.003113, y: 10.003144}
+      - {x: 11.003144, y: 10.003174}
+      - {x: 11.003115, y: 16.003145}
+      - {x: -7.0031447, y: 16.003117}
+      - {x: -7.003115, y: -16.003145}
+    - - {x: 35.996857, y: -14.996827}
+      - {x: 25.003145, y: -14.996827}
+      - {x: 25.003117, y: -5.9968553}
+      - {x: 12.5, y: -5.9968257}
+      - {x: 12.50003, y: -3.0031447}
+      - {x: 13.003144, y: -3.0031157}
+      - {x: 13.00314, y: -2.185528}
+      - {x: 12.87989, y: -2.0006127}
+      - {x: 13.003144, y: -1.8773476}
+      - {x: 13.003115, y: -0.9968553}
+      - {x: 11.996856, y: -0.9968846}
+      - {x: 11.996864, y: -1.8773661}
+      - {x: 12.116265, y: -1.9968553}
+      - {x: 12.059743, y: -1.996874}
+      - {x: 11.996856, y: -2.1855385}
+      - {x: 11.996826, y: -5.9968553}
+      - {x: 9.996856, y: -5.9968843}
+      - {x: 9.996826, y: -8}
       - {x: 8, y: -7.9999704}
       - {x: 7.9999704, y: -7}
       - {x: 5, y: -7.0000296}
@@ -135754,40 +135743,40 @@ CompositeCollider2D:
       - {x: -2.0000293, y: -7}
       - {x: -5, y: -7.0000296}
       - {x: -5.0000296, y: -8}
-      - {x: -6, y: -7.9999704}
-      - {x: -5.9999704, y: 7}
-      - {x: 1, y: 7.0000296}
-      - {x: 0.99997073, y: 7.625}
-      - {x: -6, y: 7.6250296}
-      - {x: -5.9999704, y: 15}
-      - {x: 10, y: 14.999971}
-      - {x: 9.99997, y: 11.625}
-      - {x: 5, y: 11.62497}
-      - {x: 5.000029, y: 11}
-      - {x: 10, y: 10.99997}
-      - {x: 10.00003, y: 9}
-      - {x: 12, y: 8.99997}
-      - {x: 12.000009, y: 5.1249924}
-      - {x: 12.124913, y: 5}
-      - {x: 12.062493, y: 4.9999814}
-      - {x: 12, y: 4.812496}
-      - {x: 12.00003, y: 4}
-      - {x: 13, y: 4.000029}
-      - {x: 12.999996, y: 4.8125067}
-      - {x: 12.875016, y: 5.000016}
-      - {x: 13, y: 5.125011}
-      - {x: 12.99997, y: 6}
-      - {x: 12.5, y: 6.0000296}
-      - {x: 12.50003, y: 9}
-      - {x: 36, y: 8.99997}
-    - - {x: 17.999971, y: 2}
-      - {x: 17.999971, y: 5}
-      - {x: 15, y: 4.999971}
-      - {x: 15.000029, y: 2}
-    - - {x: 23.999971, y: -2}
-      - {x: 23.999971, y: 1}
-      - {x: 21, y: 0.99997073}
-      - {x: 21.000029, y: -2}
+      - {x: -5.9968553, y: -7.9999704}
+      - {x: -5.9968257, y: 6.9968553}
+      - {x: 1.0031447, y: 6.996885}
+      - {x: 1.0031154, y: 7.6257863}
+      - {x: -5.9968553, y: 7.625816}
+      - {x: -5.9968257, y: 14.996856}
+      - {x: 9.996856, y: 14.996827}
+      - {x: 9.996826, y: 11.625786}
+      - {x: 4.9968553, y: 11.625756}
+      - {x: 4.9968843, y: 10.996856}
+      - {x: 9.996856, y: 10.996826}
+      - {x: 9.996885, y: 8.996856}
+      - {x: 11.996856, y: 8.996826}
+      - {x: 11.996864, y: 5.122634}
+      - {x: 12.116265, y: 5.0031447}
+      - {x: 12.059743, y: 5.003126}
+      - {x: 11.996856, y: 4.8144617}
+      - {x: 11.996885, y: 3.9968553}
+      - {x: 13.003144, y: 3.9968843}
+      - {x: 13.00314, y: 4.814472}
+      - {x: 12.87989, y: 4.9993873}
+      - {x: 13.003144, y: 5.1226525}
+      - {x: 13.003115, y: 6.0031447}
+      - {x: 12.5, y: 6.0031743}
+      - {x: 12.50003, y: 8.996856}
+      - {x: 35.996857, y: 8.996826}
+    - - {x: 18.003117, y: 1.9968553}
+      - {x: 18.003117, y: 5.0031447}
+      - {x: 14.996856, y: 5.0031157}
+      - {x: 14.996885, y: 1.9968553}
+    - - {x: 24.003117, y: -2.0031447}
+      - {x: 24.003117, y: 1.0031447}
+      - {x: 20.996855, y: 1.0031154}
+      - {x: 20.996883, y: -2.0031447}
   m_VertexDistance: 0.0005
   m_OffsetDistance: 0.00005
   m_UseDelaunayMesh: 0
@@ -135907,7 +135896,7 @@ TilemapRenderer:
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
+  m_ChunkCullingBounds: {x: 0.0031446815, y: 0.0031446815, z: 0}
   m_MaxChunkCount: 16
   m_MaxFrameAge: 16
   m_SortOrder: 0
@@ -140147,7 +140136,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: Birdie
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 31f0004710c50c148875f3cfdefc7482, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: c6cf50bb9dc0f3e4598ca4668c91ea22, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: 79459efec17a4d00a321bdcc27bbc385, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -146374,6 +146363,12 @@ MonoBehaviour:
   gold: 0
   goldText: {fileID: 104543804}
   IncomeText: {fileID: 1535290731}
+  PowerText: {fileID: 0}
+  MulliganText: {fileID: 0}
+  TractionText: {fileID: 0}
+  BouncinessText: {fileID: 0}
+  MagnetismText: {fileID: 0}
+  ResistsText: {fileID: 0}
 --- !u!4 &1836141183
 Transform:
   m_ObjectHideFlags: 0
@@ -162466,48 +162461,48 @@ CompositeCollider2D:
   m_ColliderPaths: []
   m_CompositePaths:
     m_Paths:
-    - - {x: 49.999973, y: -18}
-      - {x: 49.999973, y: -8}
-      - {x: 47, y: -7.9999704}
-      - {x: 46.999973, y: -3}
-      - {x: 38, y: -3.0000293}
-      - {x: 37.999973, y: -8}
-      - {x: 36, y: -7.9999704}
-      - {x: 35.999973, y: 13}
-      - {x: -7, y: 12.99997}
-      - {x: -6.9999704, y: -4}
-      - {x: 10, y: -3.999971}
-      - {x: 10.00003, y: 0}
-      - {x: 25, y: -0.0000294}
-      - {x: 25.000029, y: -18}
-    - - {x: 49, y: -16.999971}
-      - {x: 26, y: -16.999971}
-      - {x: 25.999971, y: 1}
-      - {x: 9, y: 0.99997073}
-      - {x: 8.99997, y: -2}
-      - {x: 8, y: -2.0000293}
-      - {x: 7.9999704, y: -3}
-      - {x: -5, y: -2.9999707}
-      - {x: -5.000029, y: -2}
-      - {x: -6, y: -1.9999707}
-      - {x: -5.9999704, y: 11}
-      - {x: -5, y: 11.00003}
-      - {x: -4.9999704, y: 12}
-      - {x: 35, y: 11.99997}
-      - {x: 35.00003, y: -9}
-      - {x: 39, y: -8.99997}
-      - {x: 39.00003, y: -4}
-      - {x: 46, y: -4.0000296}
-      - {x: 46.00003, y: -9}
-      - {x: 49, y: -9.00003}
-    - - {x: 24.999971, y: 4}
-      - {x: 24.999971, y: 9}
-      - {x: 10, y: 8.99997}
-      - {x: 10.00003, y: 4}
-    - - {x: 32.999973, y: -5}
-      - {x: 32.999973, y: -1}
-      - {x: 28, y: -1.0000293}
-      - {x: 28.000029, y: -5}
+    - - {x: 50.003113, y: -18.003145}
+      - {x: 50.003113, y: -7.9968553}
+      - {x: 47.003143, y: -7.9968257}
+      - {x: 47.003113, y: -2.9968553}
+      - {x: 37.996857, y: -2.9968843}
+      - {x: 37.99683, y: -7.9968553}
+      - {x: 36.003143, y: -7.9968257}
+      - {x: 36.003113, y: 13.003144}
+      - {x: -7.0031447, y: 13.003115}
+      - {x: -7.003115, y: -4.0031447}
+      - {x: 10.003144, y: -4.0031157}
+      - {x: 10.003174, y: -0.0031446}
+      - {x: 24.996855, y: -0.003174}
+      - {x: 24.996883, y: -18.003145}
+    - - {x: 48.996857, y: -16.996826}
+      - {x: 26.003145, y: -16.996826}
+      - {x: 26.003117, y: 1.0031447}
+      - {x: 8.996856, y: 1.0031154}
+      - {x: 8.996826, y: -1.9968553}
+      - {x: 7.9968553, y: -1.9968845}
+      - {x: 7.9968257, y: -2.9968553}
+      - {x: -4.9968553, y: -2.996826}
+      - {x: -4.9968843, y: -1.9968553}
+      - {x: -5.9968553, y: -1.9968258}
+      - {x: -5.9968257, y: 10.996856}
+      - {x: -4.9968553, y: 10.996885}
+      - {x: -4.9968257, y: 11.996856}
+      - {x: 34.996857, y: 11.996826}
+      - {x: 34.996887, y: -9.003144}
+      - {x: 39.003143, y: -9.003115}
+      - {x: 39.00317, y: -4.0031447}
+      - {x: 45.996857, y: -4.0031743}
+      - {x: 45.996887, y: -9.003144}
+      - {x: 48.996857, y: -9.003174}
+    - - {x: 25.003117, y: 3.9968553}
+      - {x: 25.003117, y: 9.003144}
+      - {x: 9.996856, y: 9.003115}
+      - {x: 9.996885, y: 3.9968553}
+    - - {x: 33.003113, y: -5.0031447}
+      - {x: 33.003113, y: -0.9968553}
+      - {x: 27.996855, y: -0.9968846}
+      - {x: 27.996883, y: -5.0031447}
   m_VertexDistance: 0.0005
   m_OffsetDistance: 0.00005
   m_UseDelaunayMesh: 0
@@ -162627,7 +162622,7 @@ TilemapRenderer:
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
+  m_ChunkCullingBounds: {x: 0.0031446815, y: 0.0031446815, z: 0}
   m_MaxChunkCount: 16
   m_MaxFrameAge: 16
   m_SortOrder: 0
